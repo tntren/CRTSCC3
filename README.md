@@ -1,6 +1,6 @@
 # CRTSCC3
 
-An audio reactive visualizer made in C with SDL2. The crash at the end is fake.
+Random C app, does nothing except for a fake crash at the end and an image zooming in and out to the song.
 
 ## Warning
 
