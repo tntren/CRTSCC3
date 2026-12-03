@@ -8,7 +8,7 @@ Clicking the button in the bottom center of the screen ("Play" in Arabic I think
 (or try alt tabbing / the Win + Tab key to swap to a second desktop and open task manager from there)
 
 ## AI Usage
-I made this partially with AI because I don't know everything about it, and mainly just asked it questions on how to use certain things in how C works or SDL2, for example:
+I made this partially with AI because I don't know everything about C, and mainly just asked it questions on how to use certain things in how C works or SDL2, for example:
 "how do i make this image partially transparent `code block here`".
 
 ## Building
@@ -20,7 +20,7 @@ Point the projects include and library directories at your SDL2 install, and kee
 
 ## Required files (not included)
 
-The build needs to sound headers that aren't in the repo because the audio is copyrighted, create them yourself from audio files you have the right to use:
+The build needs two sound headers that aren't in the repo because the audio is copyrighted, create them yourself from audio files you have the right to use:
 
 1. Convert each audio file to a C array with https://notisrac.github.io/FileToCArray/
 2. Save the output in `FirstCApp/` folder (root) with these exact names:
