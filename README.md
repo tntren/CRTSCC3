@@ -4,7 +4,8 @@ An audio reactive visualizer made in C with SDL2. The crash at the end is fake.
 
 ## Warning
 
-Clicking the button in the bottom center of the screen (Play in arabic) triggers the fake crash, and the window stops responding afterward. To close it, press Ctrl+Shift+Esc and end `CRTSCC3.exe` in Task Manager.
+Clicking the button in the bottom center of the screen ("Play" in Arabic I think) triggers the fake crash, and the window stops responding afterward. To close it, press Ctrl+Shift+Esc and end `CRTSCC3.exe` in Task Manager.
+(or try alt tabbing / the Win + Tab key to swap to a second desktop and open task manager from there)
 
 ## Building
 
